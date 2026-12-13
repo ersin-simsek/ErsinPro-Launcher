@@ -1,4 +1,4 @@
-[English](README.md) | [Deutsch](docs/README.de.md)
+[English](README.md) | [Türkçe](docs/README.tr.md) | [Deutsch](docs/README.de.md)
 
 # ErsinPro
 
@@ -6,7 +6,14 @@
 
 ErsinPro is a native Java launcher for TVs and projectors operated with a D-pad. It was built and tested on a Yasomi Optive X5 running Android 9 (API 28) with 1 GB RAM.
 
-**On the physical X5, the transition from the factory launcher’s first draw to ErsinPro’s first draw fell from about 91.9 s to 3.627 s.** The comparison used one controlled reboot per version. [Measurement and limits](docs/performance.md)
+
+## Project Background
+
+ErsinPro started as a personal project to replace the slow, ad-supported interface of my own Android projector.
+
+I wanted a lightweight, clean and easy-to-use home screen that would work well on a device with limited hardware resources.
+
+The project focuses on remote-control navigation, low resource usage, practical customisation and a distraction-free interface. I worked on the product requirements, design decisions, physical device testing and iterative improvements using AI-assisted development tools.
 
 ## Modern Clean screenshots
 
@@ -59,7 +66,7 @@ The two native horizontal scrollers cache icons near the viewport and release of
 
 ## Build and installation
 
-Install JDK 17, PowerShell 7, Android SDK Platform 34 and Build Tools 34.0.0. Set `ANDROID_HOME` or pass `-SdkRoot`. Windows also checks the standard Android Studio SDK path.
+From the repository root, use JDK 17, PowerShell 7, Android SDK Platform 34 and Build Tools 34.0.0. Set `ANDROID_HOME` or pass `-SdkRoot`. Windows also checks the standard Android Studio SDK path.
 
 ```powershell
 ./tools/test.ps1
@@ -84,7 +91,7 @@ ErsinPro was developed with assistance from OpenAI Codex. The project owner guid
 
 ## Development and roadmap
 
-The current development version is v0.2.7-alpha. Next validation steps are repeated X5 reboots, controlled warm-start and memory measurements, and remote testing at supported display outputs. Device profiles, diagnostics and adaptive performance are planned. [Changelog](CHANGELOG.md) · [Release process](docs/release.md)
+The source version is v0.2.7-alpha. Build the debug APK locally from the public source. Next validation steps are repeated X5 reboots, controlled warm-start and memory measurements, and remote testing at supported display outputs. Device profiles, diagnostics and adaptive performance are planned. [Changelog](CHANGELOG.md) · [Release process](docs/release.md)
 
 ## Contributing and license
 

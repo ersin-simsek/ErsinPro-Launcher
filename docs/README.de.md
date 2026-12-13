@@ -1,4 +1,4 @@
-[English](../README.md) | [Deutsch](README.de.md)
+[English](../README.md) | [Türkçe](README.tr.md) | [Deutsch](README.de.md)
 
 # ErsinPro
 
@@ -6,7 +6,14 @@
 
 ErsinPro ist ein nativer Java-Launcher für Fernseher und Projektoren mit Steuerkreuz-Fernbedienung. Entwickelt und getestet wurde er auf einem Yasomi Optive X5 mit Android 9 (API 28) und 1 GB Arbeitsspeicher.
 
-**Auf dem X5 verkürzte sich die Zeit zwischen der ersten Darstellung des Werkslaunchers und der ersten Darstellung von ErsinPro von etwa 91,9 s auf 3,627 s.** Der Vergleich beruht auf einem kontrollierten Neustart pro Version. [Messung und Grenzen](performance.md)
+
+## Projekthintergrund
+
+ErsinPro entstand als persönliches Projekt, um die langsame und werbefinanzierte Benutzeroberfläche meines eigenen Android-Projektors zu ersetzen.
+
+Mein Ziel war ein schlanker, übersichtlicher und einfach bedienbarer Startbildschirm für Geräte mit begrenzten Hardwareressourcen.
+
+Der Schwerpunkt liegt auf der Navigation per Fernbedienung, einem geringen Ressourcenverbrauch, individuellen Einstellungen und einer ablenkungsfreien Benutzeroberfläche. Mithilfe KI-gestützter Entwicklungswerkzeuge habe ich die Anforderungen definiert, Designentscheidungen getroffen und die Anwendung auf realer Hardware getestet und verbessert.
 
 ## Bildschirmaufnahmen im Modern-Clean-Design
 
@@ -59,7 +66,7 @@ Die beiden nativen horizontalen Scrollbereiche laden Symbole in der Nähe des si
 
 ## Build und Installation
 
-Installiere JDK 17, PowerShell 7, Android SDK Platform 34 und Build Tools 34.0.0. Setze `ANDROID_HOME` oder übergib `-SdkRoot`. Unter Windows prüft das Skript zusätzlich den Standardpfad von Android Studio.
+Für den Build im Stammverzeichnis des Repositorys sind JDK 17, PowerShell 7, Android SDK Platform 34 und Build Tools 34.0.0 erforderlich. Setze `ANDROID_HOME` oder übergib `-SdkRoot`. Unter Windows prüft das Skript zusätzlich den Standardpfad von Android Studio.
 
 ```powershell
 ./tools/test.ps1
@@ -84,7 +91,7 @@ ErsinPro wurde mit Unterstützung von OpenAI Codex entwickelt. Der Projektverant
 
 ## Entwicklung und Ausblick
 
-Die aktuelle Entwicklungsversion ist v0.2.7-alpha. Als Nächstes folgen weitere Neustartversuche auf dem X5, kontrollierte Warmstart- und Speichermessungen sowie Fernbedienungstests bei den unterstützten Ausgabeauflösungen. Geräteprofile, Diagnosefunktionen und adaptive Leistungsanpassung sind geplant. [Änderungsprotokoll](../CHANGELOG.md) · [Veröffentlichungsprozess](release.md)
+Der Quellcode hat den Stand v0.2.7-alpha. Die Debug-APK lässt sich lokal aus dem öffentlichen Quellcode erstellen. Als Nächstes folgen weitere Neustartversuche auf dem X5, kontrollierte Warmstart- und Speichermessungen sowie Fernbedienungstests bei den unterstützten Ausgabeauflösungen. Geräteprofile, Diagnosefunktionen und adaptive Leistungsanpassung sind geplant. [Änderungsprotokoll](../CHANGELOG.md) · [Veröffentlichungsprozess](release.md)
 
 ## Mitwirken und Lizenz
 
