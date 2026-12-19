@@ -51,6 +51,6 @@ Für lokale UI-Tests einen kurzlebigen Emulator mit englischer Systemsprache ver
 
 ## Mein Beitrag
 
-Ich habe die Anforderungen und Designentscheidungen festgelegt, bei der Entwicklung KI-gestützte Werkzeuge genutzt und die Anwendung am physischen Projektor getestet und verbessert. ErsinPro wurde mit Unterstützung von OpenAI Codex entwickelt.
+Ich habe den Startbildschirm für die Fernbedienung meines Projektors mit 1 GB RAM entworfen und auf dem Gerät getestet. Bei der Umsetzung habe ich OpenAI Codex genutzt.
 
 [Mitwirken](CONTRIBUTING.md) · [Apache License 2.0](LICENSE)

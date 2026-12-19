@@ -51,6 +51,6 @@ Yerel arayüz testleri için sistem dili İngilizce olan geçici bir emülatörd
 
 ## Katkım
 
-Projenin fikrini, ihtiyaçlarını ve tasarım kararlarını belirledim. Geliştirme sürecinde yapay zekâ destekli araçlardan yararlandım ve uygulamayı fiziksel projektörde test ederek gerekli iyileştirmeleri yaptım. ErsinPro, OpenAI Codex'in yardımıyla geliştirildi.
+Ana ekranı 1 GB RAM’li projeksiyon cihazımda kumandayla rahatça kullanabilmek için tasarladım ve cihaz üzerinde test ettim. Geliştirme sırasında OpenAI Codex’ten destek aldım.
 
 [Katkı yönergeleri](CONTRIBUTING.md) · [Apache License 2.0](LICENSE)

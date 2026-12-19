@@ -51,6 +51,6 @@ For local UI tests use a disposable emulator with an English system locale: `./t
 
 ## My contribution
 
-I defined the requirements and design decisions, used AI-assisted development tools during implementation, and tested and improved the application on the physical projector. ErsinPro was developed with assistance from OpenAI Codex.
+I designed the launcher for remote control on my 1 GB projector and tested it on the device. I used OpenAI Codex during implementation.
 
 [Contributing](CONTRIBUTING.md) · [Apache License 2.0](LICENSE)
